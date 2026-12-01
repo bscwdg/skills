@@ -11,3 +11,9 @@ umi-feiyu-pack.zip
 # Python 运行缓存（umi-feiyu-pack 四脚本）
 __pycache__/
 *.pyc
+
+# vibe-knowledge-studio：字体是第三方系统字体（STSong / Georgia / Consolas 等），不随仓库分发
+# 首次使用运行 python vibe-knowledge-studio/engine/get_fonts.py 生成
+vibe-knowledge-studio/engine/fonts/*.ttf
+vibe-knowledge-studio/engine/fonts/*.part
+

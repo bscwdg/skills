@@ -1,0 +1,134 @@
+1
+00:00:00,900 --> 00:00:04,600
+你买到的是一块显卡。
+What you bought is a graphics card.
+
+2
+00:00:05,200 --> 00:00:08,600
+它却在算一件，当初没人打算让它算的事。
+Yet it now computes something nobody meant it for.
+
+3
+00:00:09,200 --> 00:00:13,600
+1993 年，三个人在圣何塞的一家餐厅里。
+In 1993, three men sat in a diner in San Jose.
+
+4
+00:00:14,400 --> 00:00:18,800
+他们要做的，是让屏幕上的光，亮得快一点。
+Their goal: make the light on screen come up faster.
+
+5
+00:00:19,200 --> 00:00:23,400
+公司叫 NVIDIA，那年它还没有产品。
+The company was NVIDIA. It had no product yet.
+
+6
+00:00:25,200 --> 00:00:29,200
+1999 年，第一块GPU卖了出去。
+In 1999, the first GPU went on sale.
+
+7
+00:00:29,800 --> 00:00:33,800
+一块 1080p 的画面，是 207 万个像素。
+One 1080p frame is 2.07 million pixels.
+
+8
+00:00:34,400 --> 00:00:38,600
+一个一个画太慢；一起画，就快了。
+One by one is slow. All at once is fast.
+
+9
+00:00:39,400 --> 00:00:43,600
+一颗 CPU，像一个聪明的博士：什么都会，一次只做一件。
+A CPU is a brilliant PhD: it can do anything, one thing at a time.
+
+10
+00:00:44,200 --> 00:00:48,600
+GPU 是一万个笨工人：只会乘加，但一起做。
+A GPU is ten thousand fools: only multiply-add, but all at once.
+
+11
+00:00:49,200 --> 00:00:53,400
+图形计算的秘密就一句话：同一句指令，对一整片像素说一遍。
+Graphics has one trick: one instruction, said to a whole sheet of pixels.
+
+12
+00:00:55,200 --> 00:00:59,600
+神经网络的一层，是一次矩阵乘法。
+One layer of a neural network is one matrix multiply.
+
+13
+00:01:00,200 --> 00:01:04,400
+同一句乘加，对着一整片数字，说一遍。
+The same multiply-add, said to a sheet of numbers.
+
+14
+00:01:05,000 --> 00:01:08,800
+这活儿，显卡已经干了二十年。
+The graphics card had been doing exactly this for twenty years.
+
+15
+00:01:10,200 --> 00:01:14,400
+2006 年，NVIDIA 把这些工人的说明书公开了。
+In 2006, NVIDIA published the manual for those workers: CUDA.
+
+16
+00:01:15,000 --> 00:01:19,200
+十年里，几乎没人来用。
+For ten years, almost nobody came.
+
+17
+00:01:21,600 --> 00:01:26,000
+2012 年，两个学生用两块游戏显卡去认一百万张图。
+In 2012, two students used two gaming cards to recognize a million images.
+
+18
+00:01:26,600 --> 00:01:30,800
+错误率从 26% 掉到 15.3%。
+Error fell from 26% to 15.3%.
+
+19
+00:01:31,400 --> 00:01:35,400
+全行业那天才明白：这活儿该用显卡干。
+That day the industry learned which chip this work belonged to.
+
+20
+00:01:37,600 --> 00:01:41,800
+2024 年 6 月，它成了全球市值最高的公司。
+In June 2024, it became the most valuable company on earth.
+
+21
+00:01:42,600 --> 00:01:46,800
+数据中心里的 AI 芯片，八成是它的。
+Eighty percent of AI chips in data centers are its.
+
+22
+00:01:47,800 --> 00:01:52,200
+一张 H100：16,896 个核，旁边贴着内存。
+One H100: 16,896 cores, with memory right beside them.
+
+23
+00:01:53,200 --> 00:01:57,800
+但真正的瓶颈，已经不是算，是把几万张卡连起来。
+The bottleneck is no longer compute. It is wiring tens of thousands of cards together.
+
+24
+00:01:58,600 --> 00:02:02,800
+算力的形状，从来不是一颗芯片，是一张网。
+The shape of compute was never a chip. It is a net.
+
+25
+00:02:05,400 --> 00:02:09,600
+三十年后，那张餐巾纸上画的还是同一件事。
+Thirty years on, the napkin still draws the same thing.
+
+26
+00:02:10,200 --> 00:02:14,400
+不是一个更快的芯片。
+Not a faster chip.
+
+27
+00:02:15,000 --> 00:02:19,600
+是一万个笨工人，同时做同一件事。
+Ten thousand fools, doing the same thing at the same time.
